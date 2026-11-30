@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "4.2",
-  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2/wlh-glass.apk",
+  "versionCode": 33,
+  "versionName": "4.2.1",
+  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2.1/wlh-glass.apk",
   "premium": "https://wlhglass-prem.wilhoite-lux.workers.dev",
-  "notes": "WLH Glass 4.2: Host mode welcome screen for Airbnb and rentals (Wi-Fi QR code, house rules), Family photo frame that family can add photos to from anywhere, Type from your phone (keyboard and remote), automatic settings backup to your license, and Kids mode with allowed apps only. Find them in Settings."
+  "notes": "WLH Glass 4.2.1: the Host mode welcome screen now fits long titles and guest names. Includes everything in 4.2: Host mode, Family photo frame, Type from your phone, settings backup and Kids mode."
 }
