@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2.1",
-  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2.1/wlh-glass.apk",
+  "versionCode": 34,
+  "versionName": "4.2.2",
+  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2.2/wlh-glass.apk",
   "premium": "https://wlhglass-prem.wilhoite-lux.workers.dev",
-  "notes": "WLH Glass 4.2.1: the Host mode welcome screen now fits long titles and guest names. Includes everything in 4.2: Host mode, Family photo frame, Type from your phone, settings backup and Kids mode."
+  "notes": "WLH Glass 4.2.2: Type from your phone now has Search on TV. It searches in the app that's open, like YouTube or Plex, or the TV's own search. Includes Host mode, Family photo frame, settings backup and Kids mode."
 }
