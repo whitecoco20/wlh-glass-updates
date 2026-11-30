@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "4.2.2",
-  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2.2/wlh-glass.apk",
+  "versionCode": 35,
+  "versionName": "4.2.3",
+  "apk": "https://github.com/whitecoco20/wlh-glass-updates/releases/download/v4.2.3/wlh-glass.apk",
   "premium": "https://wlhglass-prem.wilhoite-lux.workers.dev",
-  "notes": "WLH Glass 4.2.2: Type from your phone now has Search on TV. It searches in the app that's open, like YouTube or Plex, or the TV's own search. Includes Host mode, Family photo frame, settings backup and Kids mode."
+  "notes": "WLH Glass 4.2.3: the connection badge at the top now shows your VPN location as soon as the VPN connects. Includes Search on TV from your phone, Host mode, Family photo frame, settings backup and Kids mode."
 }
