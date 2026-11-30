@@ -8,6 +8,15 @@ A fast, ad-free "liquid glass" home screen for Google TV, Android TV and Amazon 
 
 Built and tested on an **onn. Full HD Streaming Device** (Google TV, Android 14). It should work on other Google TV / Android TV boxes running Android 9 or newer.
 
+
+## New in 4.2
+
+- **Host mode:** a welcome screen for Airbnb, rentals and waiting rooms, with the guest's name, a Wi-Fi QR code, house rules, local tips and checkout time. Edit it from your phone.
+- **Family photo frame:** share a link and family can add photos from anywhere. The TV shows them full screen with who sent them.
+- **Type from your phone:** your phone becomes a keyboard and remote for any app on the TV.
+- **Settings backup:** your setup saves to your license and comes back on a new or reset TV.
+- **Kids mode:** only the apps a parent picks can open, with time left on screen.
+
 ## What you get
 
 - **13 languages.** English, Español, Português, Français, Deutsch, Italiano, Nederlands, Polski, Türkçe, Русский, 中文, 日本語 and हिन्दी. You pick on first start (it suggests your TV's language); change it any time in Settings › Language. Dates, weather, sports and the phone photo page follow it.
