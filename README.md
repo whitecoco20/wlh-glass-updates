@@ -56,7 +56,7 @@ Tried it on another device? Open an issue with the model, Android version and wh
 
 ## Price
 
-WLH Glass is a **$100 one-time purchase per TV**. No ads, no account, no subscription.
+WLH Glass is a **$20 one-time purchase per TV**. No ads, no account, no subscription.
 
 When you open WLH Glass on a TV that isn't unlocked, it shows a QR code. Scan it with your phone and pay once with Stripe (card, Apple Pay or Google Pay). The TV unlocks by itself a few seconds later, with everything: home screen, weather, news ticker, sports scores, scoreboard, where to watch, world clocks, backgrounds, 13 languages, profiles, PIN lock, screen time and bedtime. The key only works on the TV that showed the code, and it comes back by itself if you reinstall.
 
@@ -66,7 +66,7 @@ After paying you also get a **license code** (WLH-XXXX-XXXX). If you reset or re
 
 ## WLH Glass Web (any browser)
 
-WLH Glass Web is also a $100 one-time unlock, per browser. The page shows a QR code and a Buy now button; it unlocks by itself after payment.
+WLH Glass Web is also a $20 one-time unlock, per browser. The page shows a QR code and a Buy now button; it unlocks by itself after payment.
 
 **https://raw.githack.com/whitecoco20/wlh-glass-updates/main/docs/index.html**
 
